@@ -1,0 +1,27 @@
+# MySQL
+DB_HOST=mysql
+DB_PORT=3306
+DB_USER=TuUsuariodeBD
+DB_PASSWORD=TuPassworddeBD
+DB_NAME=tickets
+
+# Redis
+REDIS_HOST=127.0.0.1
+REDIS_PORT=6379
+
+# JWT
+JWT_SECRET=supersecretaccess
+JWT_EXP=15m
+JWT_EXPIRES_IN=1h
+JWT_REFRESH_SECRET=supersecretrefresh
+JWT_REFRESH_EXP=7d
+
+# Mail (Mailtrap)
+SMTP_HOST=smtp.mailtrap.io
+SMTP_PORT=2525
+SMTP_USER=
+SMTP_PASS=
+
+# App
+PORT=4000
+NODE_ENV=development
